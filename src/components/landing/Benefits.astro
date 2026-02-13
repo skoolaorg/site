@@ -1,0 +1,102 @@
+<section id="benefits">
+  <div class="px-8 py-12 max-w-xl mx-auto">
+    <div>
+      <h2 class="text-4xl tracking-tight text-neutral-900 text-balance font-medium">
+        Benefits
+      </h2>
+    </div>
+    <div class="mt-6">
+      <div class="flex gap-2" role="tablist" aria-label="Benefits">
+        <button id="tab-students" role="tab" aria-selected="true" aria-controls="panel-students" class="rounded-xl px-4 py-2 text-sm font-medium border bg-[#008751] text-white border-[#008751]">For Students</button>
+        <button id="tab-teachers" role="tab" aria-selected="false" aria-controls="panel-teachers" class="rounded-xl px-4 py-2 text-sm font-medium border bg-white text-neutral-900 border-neutral-300">For Teachers</button>
+      </div>
+      <div class="mt-6 relative">
+        <div id="panel-students" role="tabpanel" aria-labelledby="tab-students" class="transition-opacity duration-300 opacity-100">
+          <ul class="text-base text-neutral-600 space-y-2">
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Instant feedback on mistakes</span>
+            </li>
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Repeated practice variations to build mastery</span>
+            </li>
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Improved exam confidence</span>
+            </li>
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Learn from mistakes, at your pace</span>
+            </li>
+          </ul>
+        </div>
+        <div id="panel-teachers" role="tabpanel" aria-labelledby="tab-teachers" class="transition-opacity duration-300 opacity-0 absolute inset-0 pointer-events-none">
+          <ul class="text-base text-neutral-600 space-y-2">
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Assign homework easily</span>
+            </li>
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Track student and class performance</span>
+            </li>
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Save grading time with clear insights</span>
+            </li>
+            <li class="flex gap-2">
+              <span class="size-2 rounded-full bg-[#008751] mt-2"></span>
+              <span>Data-driven teaching for better outcomes</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script>
+      const tabStudents = document.getElementById('tab-students');
+      const tabTeachers = document.getElementById('tab-teachers');
+      const panelStudents = document.getElementById('panel-students');
+      const panelTeachers = document.getElementById('panel-teachers');
+      function activateStudents() {
+        tabStudents.classList.add('bg-[#008751]','text-white','border-[#008751]');
+        tabStudents.classList.remove('bg-white','text-neutral-900','border-neutral-300');
+        tabTeachers.classList.add('bg-white','text-neutral-900','border-neutral-300');
+        tabTeachers.classList.remove('bg-[#008751]','text-white','border-[#008751]');
+        tabStudents.setAttribute('aria-selected', 'true');
+        tabTeachers.setAttribute('aria-selected', 'false');
+        panelStudents.classList.remove('opacity-0','absolute','pointer-events-none');
+        panelStudents.classList.add('opacity-100');
+        panelTeachers.classList.remove('opacity-100');
+        panelTeachers.classList.add('opacity-0','absolute','pointer-events-none');
+      }
+      function activateTeachers() {
+        tabTeachers.classList.add('bg-[#008751]','text-white','border-[#008751]');
+        tabTeachers.classList.remove('bg-white','text-neutral-900','border-neutral-300');
+        tabStudents.classList.add('bg-white','text-neutral-900','border-neutral-300');
+        tabStudents.classList.remove('bg-[#008751]','text-white','border-[#008751]');
+        tabStudents.setAttribute('aria-selected', 'false');
+        tabTeachers.setAttribute('aria-selected', 'true');
+        panelTeachers.classList.remove('opacity-0','absolute','pointer-events-none');
+        panelTeachers.classList.add('opacity-100');
+        panelStudents.classList.remove('opacity-100');
+        panelStudents.classList.add('opacity-0','absolute','pointer-events-none');
+      }
+      function handleKey(e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          if (document.activeElement === tabStudents) {
+            tabTeachers.focus();
+            activateTeachers();
+          } else {
+            tabStudents.focus();
+            activateStudents();
+          }
+        }
+      }
+      tabStudents.addEventListener('click', activateStudents);
+      tabTeachers.addEventListener('click', activateTeachers);
+      tabStudents.addEventListener('keydown', handleKey);
+      tabTeachers.addEventListener('keydown', handleKey);
+    </script>
+  </div>
+</section>

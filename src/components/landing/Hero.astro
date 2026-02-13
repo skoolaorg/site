@@ -1,38 +1,28 @@
 ---
 import BigLogo from "@/components/assets/BigLogo.astro";
+import HeroIllustration from "@/components/landing/HeroIllustration.astro";
 ---
-
-<section class="overflow-hidden relative">
+<section class="overflow-hidden relative" id="hero">
   <!-- <BigLogo class="lg:-mx-4 opacity-4 absolute inset-0" /> -->
-  <div class="py-12 max-w-xl mx-auto px-8 relative">
-  <div class="bg-white border border-neutral-100 tracking-tight text-black shadow-xl shadow-neutral-900/4 font-medium text-2xl  py-2 px-4 rounded-xl ">Skoola</div>
-
-    <div>
-      <!-- <span
-        class="inline-flex items-center justify-center gap-2 rounded-full px-3 h-7.5 text-xs text-neutral-900 bg-white ring-inset"
-      >
-        <p>1 Spots available</p>
-        <div class="size-2 rounded-full bg-black border-2 border-black"></div>
-        <div class="size-2 rounded-full border-black border-2"></div>
-      </span> -->
-      <h1 class="text-4xl mt-12 tracking-tight text-neutral-900 text-balance font-medium">
-        The best way to prepare for school exams
-      </h1>
+  <div class="py-12 mx-auto px-8 relative max-w-xl lg:max-w-5xl">
+    <div class="bg-white border border-neutral-100 tracking-tight text-black shadow-xl shadow-neutral-900/4 font-medium text-2xl py-2 px-4 rounded-xl">Skoola</div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start mt-6">
+      <div>
+        <h1 class="text-4xl mt-12 tracking-tight text-neutral-900 text-balance font-medium">
+          Smarter Exam Preparation for Nigerian Schools
+        </h1>
+        <div class="grid grid-cols-1 text-base text-neutral-600 max-w-xl gap-2 h-full mt-8">
+          <p>Structured digital practice with teacher support.</p>
+          <p>Adaptive learning designed for Nigerian schools.</p>
+        </div>
+        <div class="mt-8 flex gap-3">
+          <a href="#contact" class="rounded-xl px-4 border py-2 text-sm font-medium transition-all flex items-center justify-between bg-[#008751] text-white h-10 border-[#008751] focus:ring-2 shadow-button shadow-neutral-500/5 focus:ring-[#004d30] focus:ring-offset-2 duration-200 ring-offset-neutral-200 hover:opacity-90">Request Demo</a>
+          <a href="#about" class="rounded-xl px-4 border py-2 text-sm font-medium transition-all flex items-center justify-between bg-white text-neutral-900 h-10 border-neutral-300 focus:ring-2 shadow-button shadow-neutral-500/5 focus:ring-[#004d30] focus:ring-offset-2 duration-200 ring-offset-neutral-200 hover:shadow-none">Learn More</a>
+        </div>
+      </div>
+      <div class="mt-4 lg:mt-12">
+        <HeroIllustration />
+      </div>
     </div>
-    <div
-      class="grid grid-cols-1 text-base text-neutral-600 lg:grid-cols-2 max-w-xl gap-2 group h-full mt-12"
-    >
-      <p>
- high quality and adaptive curriculum with millions of pre-made assignments aligned with NCERT and State Board. 
-      </p>
-      <p>
- Skoola replaces forced memorization practice with an innovative approach that strengthens the creative muscles of students 
-      </p>
-      
-    </div>
-    <!-- <p class="text-sm italic text-neutral-600 mt-8">
-      Embrace flexibility, halt or terminate your subscription whenever you
-      need. <span class="block text-neutral-900">⏤ No questions asked.</span>
-    </p> -->
   </div>
 </section>
