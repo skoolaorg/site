@@ -3,22 +3,21 @@ const footerLinks = [
   {
     title: "Navigation",
     links: [
-      { label: "Work", href: "#work" },
-      { label: "How it works", href: "#how" },
-      { label: "Pricing", href: "#pricing" },
-      { label: "FAQ", href: "#faq" },
+      { label: "About", href: "#about" },
+      { label: "Contact", href: "#contact" },
+      { label: "Privacy Policy", href: "#" },
     ],
   },
   {
     title: "Resources",
     links: [
       {
-        label: "Lexington Themes.",
-        href: "https://www.lexingtonthemes.com",
+        label: "Skoola",
+        href: "#",
       },
       {
-        label: "Oxbow UI",
-        href: "https://www.oxbowui.com",
+        label: "Press",
+        href: "#",
       },
     ],
   },
@@ -27,28 +26,25 @@ const footerLinks = [
     title: "Socials",
     links: [
       {
-        label: "@Mike_Andreuzza",
-        href: "https://twitter.com/Mike_Andreuzza",
+        label: "Twitter",
+        href: "#",
       },
     ],
   },
 ];
 ---
 
-<footer class="overflow-hidden">
+<footer class="overflow-hidden bg-neutral-900 text-white">
   <div class="px-8 pt-12 pb-24 max-w-xl mx-auto">
-    <!-- <div class="grid grid-cols-2 lg:grid-cols-3">
+    <div class="grid grid-cols-2 lg:grid-cols-3">
       {
         footerLinks.map((section) => (
           <div>
-            <h3 class="text-neutral-900 text-sm">{section.title}</h3>
-            <ul
-              role="list"
-              class="mt-2 text-xs flex flex-col gap-1 text-neutral-600"
-            >
+            <h3 class="text-white text-sm">{section.title}</h3>
+            <ul role="list" class="mt-2 text-xs flex flex-col gap-1 text-neutral-300">
               {section.links.map((link) => (
                 <li>
-                  <a href={link.href} class="hover:text-neutral-900">
+                  <a href={link.href} class="hover:text-white">
                     {link.label}
                   </a>
                 </li>
@@ -57,15 +53,18 @@ const footerLinks = [
           </div>
         ))
       }
-    </div> -->
-    <!-- <div class="mt-12">
-      <div class="text-sm text-neutral-900">
-        © 2025 MicroStudio. All rights reserved.
+    </div>
+    <div id="contact" class="mt-12">
+      <div class="text-sm text-white">
+        © 2026 Skoola. All rights reserved.
       </div>
-      <p class="text-xs text-neutral-600 mt-1 text-balance">
-        MicroStudio is not affiliated with Stripe, Breeew, Astro, or Tailwind
-        Labs, nor is it endorsed or sponsored by them.
+      <p class="text-xs text-neutral-300 mt-1 text-balance">
+        Skoola is a Nigerian-focused promotional platform for educational technology.
       </p>
-    </div> -->
+      <div class="mt-4 h-1 rounded-full bg-[#008751] w-24"></div>
+      <div class="mt-3 text-xs">
+        <a href="mailto:hello@skoola.ng" class="underline">hello@skoola.ng</a>
+      </div>
+    </div>
   </div>
 </footer>
